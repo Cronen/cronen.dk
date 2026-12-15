@@ -1,0 +1,20 @@
+# Lets Apache (WAMP or a web host) serve the Vue app on direct links such as
+# /cv or /projects/cronen-dk: any path that is not a real file or
+# folder is answered with index.html, and Vue Router shows the right page.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+# Keeps the whole site out of search engines: every response, including
+# images and other files the <meta name="robots"> tag in index.html can't
+# cover, tells search engines not to index it.
+# Note: don't also block crawlers in a robots.txt, or they never get to see
+# this header, and a page that is linked elsewhere can still be listed.
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
