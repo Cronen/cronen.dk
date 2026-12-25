@@ -22,8 +22,8 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    slug: 'cronen-dk',
-    title: { da: 'cronen.dk – min personlige hjemmeside', en: 'cronen.dk – my personal website' },
+    slug: 'cronk-dk',
+    title: { da: 'cronk.dk – min personlige hjemmeside', en: 'cronk.dk – my personal website' },
     year: 2026,
     summary: {
       da: 'Den side, du kigger på lige nu: mit første projekt bygget med Claude Code og en AI-first tilgang til udvikling.',

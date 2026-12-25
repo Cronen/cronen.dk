@@ -1,5 +1,5 @@
 # Lets Apache (WAMP or a web host) serve the Vue app on direct links such as
-# /cv or /projects/cronen-dk: any path that is not a real file or
+# /cv or /projects/cronk-dk: any path that is not a real file or
 # folder is answered with index.html, and Vue Router shows the right page.
 <IfModule mod_rewrite.c>
   RewriteEngine On

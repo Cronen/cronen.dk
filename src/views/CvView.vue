@@ -94,7 +94,7 @@ function printCv() {
 }
 
 // Browsers use the tab title as the PDF's file name, so while printing it is
-// changed to e.g. "Thomas Crone Larsen - CV" instead of "CV | cronen.dk".
+// changed to e.g. "Thomas Crone Larsen - CV" instead of "CV | cronk.dk".
 let normalTitle = ''
 function beforePrint() {
   normalTitle = document.title

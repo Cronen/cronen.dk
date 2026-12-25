@@ -23,7 +23,7 @@ function isCurrent(to: string) {
   return route.path === to || route.path.startsWith(`${to}/`)
 }
 
-/** "cronen.dk" is shown as "cronen" + ".dk", with the ending in the accent color. */
+/** "cronk.dk" is shown as "cronk" + ".dk", with the ending in the accent color. */
 const siteName = computed(() => {
   const name = t('site.name')
   const dot = name.lastIndexOf('.')

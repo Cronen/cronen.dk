@@ -2,7 +2,7 @@ import type en from './en'
 
 const da: typeof en = {
   site: {
-    name: 'cronen.dk',
+    name: 'cronk.dk',
   },
   nav: {
     home: 'Forside',

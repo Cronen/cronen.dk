@@ -1,6 +1,6 @@
 export default {
   site: {
-    name: 'cronen.dk',
+    name: 'cronk.dk',
   },
   nav: {
     home: 'Home',

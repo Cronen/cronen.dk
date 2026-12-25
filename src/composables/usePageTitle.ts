@@ -2,7 +2,7 @@ import { watchEffect, type MaybeRefOrGetter, toValue } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 /**
- * Sets the browser tab title to "<title> | cronen.dk" and keeps it updated,
+ * Sets the browser tab title to "<title> | cronk.dk" and keeps it updated,
  * e.g. when the language changes. An undefined title leaves the tab title alone.
  */
 export function usePageTitle(title: MaybeRefOrGetter<string | undefined>) {

@@ -1,4 +1,4 @@
-# cronen.dk
+# cronk.dk
 
 My personal website: a short introduction, my CV and documentation of the projects I have built. The site is in both Danish and English.
 
